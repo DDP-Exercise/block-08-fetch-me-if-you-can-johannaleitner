@@ -17,3 +17,13 @@
  *  When printing a post, don't forget to make a button that
  *  loads the comments for the post. Once they are loaded, print them.
  *  *******************************************************/
+
+export class Post {
+    constructor(id, userId, title, body) {
+        this.id = id;
+        this.userId = userId;
+        this.title = title;
+        this.body = body;
+        this.comments = [];
+    }
+}
