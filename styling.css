@@ -6,7 +6,7 @@ body {
 #users {
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: 15px;
 }
 
 #users > div {
